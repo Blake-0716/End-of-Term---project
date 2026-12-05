@@ -7,4 +7,5 @@ node_modules/
 build/
 dist/
 exports/
-*.m4a
+*.mp3
+local_demo/
