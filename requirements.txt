@@ -1,0 +1,6 @@
+gradio
+openai
+python-dotenv
+opencc-python-reimplemented
+edge-tts
+httpx
