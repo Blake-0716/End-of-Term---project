@@ -8,7 +8,7 @@ An end-to-end AI voice productivity assistant that transcribes bilingual Mandari
 
 [![Demo Video](https://img.youtube.com/vi/DX3rJvbr-pM/0.jpg)](https://www.youtube.com/watch?v=DX3rJvbr-pM)
 
-> **Video Link:** [https://www.youtube.com/watch?v=DX3rJvbr-pM](https://www.youtube.com/watch?v=DX3rJvbr-pM) (Unlisted on YouTube, < 3 minutes)
+> **Video Link:** [Watch Demo Video on YouTube](https://www.youtube.com/watch?v=DX3rJvbr-pM) (Unlisted on YouTube, under 3 minutes)
 
 ---
 
